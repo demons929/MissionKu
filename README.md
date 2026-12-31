@@ -1,4 +1,4 @@
-# MissionKu 🤝
+# MissionKu: Good Neighbours, Great Communities 🤝
 
 > 
 > Hackathon Project | Team JBCWD (UNIMAS)
